@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.local-data/
+.env*.local
+npm-debug.log*
+next-env.d.ts
+tsconfig.tsbuildinfo
+.DS_Store
+Danish Ansari.txt
